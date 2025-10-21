@@ -3,6 +3,6 @@
 ### Requirements:
 
 1. A copy of VSCode, up to date and running on a Windows computer
-2. Download a copy of the PSAAS zip file 
+2. Download a copy of the PSAAS zip file [text](PSAAS.zip)
 
 
