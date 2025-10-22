@@ -1,3 +1,3 @@
 Welcome to the PowerShellAsAService wiki!
 
-Head to the Getting Started page.
+Head to the Instructions page.
