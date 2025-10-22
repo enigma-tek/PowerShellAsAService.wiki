@@ -7,10 +7,27 @@
 
 ### Setup:
 3. Create 2 folders - One to unzip the PSAAS files into and one to put the build output into. (E.g. "C:\PSProject" + "C:\PSProjOutput")
-4. Open VSCode. Install the C# Dev Kit (this will also install C# and .net pieces)
+4. Open VSCode. Install the C# Dev Kit (this will also install C# and .NET Install Tool)
 <img width="417" height="441" alt="image" src="https://github.com/user-attachments/assets/ecc3eac8-29b8-4197-abbb-e96071e88217" />
 
-5. Unzip the PSAAS.zip file. Copy the folder and the CS file out of that folder and into your project folder (in this example "C:\PSProject")
+IF the .NET Install Tool WAS NOT installed with the C# Dev Kit - then install is separately.
+ 
+<img width="402" height="177" alt="image" src="https://github.com/user-attachments/assets/5373cd06-c793-4b7e-a1b9-d52ca32a2205" />
+
+
+5. Unzip the PSAAS.zip file. You should now have a folder called PSAAS.
+   - Copy the all of the contents of the PSAAS folder into your project folder (in this example "C:\PSProject")
+   - You should now have the following folder structure:
+ 
+     - PSAAS.zip
+     - PSAAS\                          (This folder can be deleted once you've copied the contents)
+        - PowerShellService            (copy this to PSProject)
+        - PSDotNet.sln                 (copy this to PSProject)
+     - PSProject\
+        - PowerShellService            (copied from PSAAS\)
+        - PSDotNet.sln                 (copied from PSAAS\)
+     - PSProjOutput\                   (folder will be empty for now)
+
 6. In VSCode - Open the "C:\PSProject\PowerShellService" folder.
 7. Open the Program.cs file -
 * Change line 10 to reflect the name you want for your service
