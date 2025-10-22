@@ -41,7 +41,7 @@ Once complete
 
 run: sc description MyAppServiceName "Put a description of your app and or its service here."
 
-You can now start/stop the service to start and stop your script
+You can now start/stop the service to start/stop your script
 
 
 
