@@ -16,7 +16,7 @@ IF the .NET Install Tool WAS NOT installed with the C# Dev Kit - then install is
 
 
 5. Unzip the PSAAS.zip file. You should now have a folder called PSAAS.
-   - Copy the all of the contents of the PSAAS folder into your project folder (in this example "C:\PSProject")
+   - Copy all of the contents of the PSAAS folder into your project folder (in this example "C:\PSProject")
    - You should now have the following folder structure:
  
      - PSAAS.zip
